@@ -1,0 +1,5 @@
+@layer components {
+  #services .card {
+    border-top: 3px solid var(--accent-primary);
+  }
+}

@@ -1,0 +1,49 @@
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--type-body);
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, p, figure, blockquote {
+    margin: 0;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--type-heading);
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+
+  h2 {
+    font-size: clamp(2.25rem, 5vw, 3.75rem);
+  }
+
+  h3 {
+    font-size: clamp(1.55rem, 3vw, 2rem);
+  }
+
+  a {
+    color: var(--accent-primary);
+    text-underline-offset: 0.22em;
+  }
+
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+}

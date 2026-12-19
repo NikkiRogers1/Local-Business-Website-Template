@@ -1,0 +1,28 @@
+@layer components {
+  #cta {
+    background: var(--highlight);
+    color: var(--panel-dark);
+    padding-block: clamp(2.75rem, 6vw, 4.5rem);
+  }
+
+  #cta .container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem 2rem;
+  }
+
+  #cta h2 {
+    max-width: 20ch;
+  }
+
+  #cta .btn {
+    background: var(--panel-dark);
+    color: var(--text-inverse);
+  }
+
+  #cta .btn:hover {
+    background: var(--accent-hover);
+  }
+}

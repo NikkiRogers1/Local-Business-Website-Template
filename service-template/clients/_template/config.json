@@ -1,0 +1,52 @@
+{
+  "business": {
+    "name": "Example Local Services",
+    "phone": "+13185550123",
+    "phoneDisplay": "(318) 555-0123",
+    "email": "hello@example.com",
+    "logo": "assets/logo.svg",
+    "address": {
+      "street": "123 Main Street",
+      "city": "Shreveport",
+      "state": "LA",
+      "postalCode": "71101",
+      "country": "US"
+    }
+  },
+  "hero": {
+    "headline": "Reliable Service You Can Trust",
+    "description": "Professional local services for your home and business.",
+    "buttonText": "Request a Free Estimate"
+  },
+  "services": [
+    {
+      "id": "installation",
+      "title": "Installation",
+      "description": "Professional installation services.",
+      "icon": "assets/icons/installation.svg"
+    },
+    {
+      "id": "repair",
+      "title": "Repair",
+      "description": "Fast and dependable repairs.",
+      "icon": "assets/icons/repair.svg"
+    },
+    {
+      "id": "maintenance",
+      "title": "Maintenance",
+      "description": "Preventative maintenance and inspections.",
+      "icon": "assets/icons/maintenance.svg"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Example Customer",
+      "quote": "Excellent service from start to finish.",
+      "rating": 5
+    }
+  ],
+  "cta": {
+    "headline": "Ready to Get Started?",
+    "buttonText": "Contact Us Today"
+  }
+}

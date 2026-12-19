@@ -1,0 +1,16 @@
+@layer tenants {
+  [data-tenant="_template"] {
+    --color-brand-600: #047857;
+    --color-neutral-900: #172b26;
+    --color-neutral-600: #475e55;
+    --bg-canvas: #f5faf7;
+    --bg-surface: #ffffff;
+    --bg-elevated: #ffffff;
+    --accent-contrast: #ffffff;
+    --font-display: Georgia, serif;
+    --font-body: Arial, sans-serif;
+    --radius-base: 0.75rem;
+    --hero-overlay-opacity: 0.65;
+    /* Set --hero-image to url("./assets/hero.webp") when a client photo is ready. */
+  }
+}

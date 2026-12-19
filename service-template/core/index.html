@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-tenant="_template">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Local Services</title>
+
+  <link rel="stylesheet" href="./tokens.css">
+  <link rel="stylesheet" href="./base.css">
+  <link rel="stylesheet" href="./layout.css">
+
+  <link rel="stylesheet" href="./components/header.css">
+  <link rel="stylesheet" href="./components/hero.css">
+  <link rel="stylesheet" href="./components/services.css">
+  <link rel="stylesheet" href="./components/testimonials.css">
+  <link rel="stylesheet" href="./components/cta.css">
+  <link rel="stylesheet" href="./components/contact.css">
+  <link rel="stylesheet" href="./components/footer.css">
+
+  <script src="./js/main.js" defer></script>
+</head>
+
+<body>
+  <header class="surface">
+    <div class="container">
+      <a class="brand" href="#hero">
+        <img id="logo" width="36" height="36" alt="" aria-hidden="true">
+        <span data-bind="business.name"></span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero section">
+      <div class="container">
+        <h1 data-bind="hero.headline"></h1>
+        <p data-bind="hero.description"></p>
+        <a class="btn" href="#contact" data-bind="hero.buttonText"></a>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Our Services</h2>
+        <div id="service-list" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section surface">
+      <div class="container">
+        <h2>Customer Reviews</h2>
+        <div id="testimonial-list" class="grid"></div>
+      </div>
+    </section>
+
+    <section id="cta" class="section">
+      <div class="container">
+        <h2 data-bind="cta.headline"></h2>
+        <a class="btn" href="#contact" data-bind="cta.buttonText"></a>
+      </div>
+    </section>
+
+    <section id="contact" class="section surface">
+      <div class="container">
+        <h2>Contact Us</h2>
+
+        <address>
+          <p data-bind="business.name"></p>
+          <p><a id="phone" data-bind="business.phoneDisplay"></a></p>
+          <p><a id="email" data-bind="business.email"></a></p>
+          <p id="address"></p>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>
+        &copy; <span id="year"></span>
+        <span data-bind="business.name"></span>
+      </p>
+    </div>
+  </footer>
+
+  <template id="service-template">
+    <article class="card">
+      <h3></h3>
+      <p></p>
+    </article>
+  </template>
+
+  <template id="testimonial-template">
+    <figure class="card">
+      <blockquote></blockquote>
+      <figcaption></figcaption>
+    </figure>
+  </template>
+</body>
+</html>

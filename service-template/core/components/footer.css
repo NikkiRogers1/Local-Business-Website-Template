@@ -1,0 +1,8 @@
+@layer components {
+  body > footer {
+    padding-block: 1.75rem;
+    background: var(--panel-dark);
+    color: var(--text-inverse);
+    font-size: 0.9rem;
+  }
+}

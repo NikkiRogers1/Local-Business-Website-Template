@@ -1,0 +1,38 @@
+@layer tokens, base, components, tenants;
+
+@layer tokens {
+  :root {
+    color-scheme: light;
+    --color-brand-600: #0d6a52;
+    --color-neutral-900: #152c25;
+    --color-neutral-600: #4b5f58;
+    --bg-canvas: #f6f6ef;
+    --bg-surface: #fffcf5;
+    --bg-elevated: #fffefa;
+    --text-primary: var(--color-neutral-900);
+    --text-secondary: var(--color-neutral-600);
+    --text-inverse: #fffdf5;
+    --accent-primary: var(--color-brand-600);
+    --accent-hover: #084d3c;
+    --accent-contrast: #fff;
+    --highlight: #e0edaa;
+    --highlight-hover: #f2facf;
+    --panel-dark: #112d24;
+    --hero-overlay-color: var(--panel-dark);
+    --hero-overlay-opacity: 0.65;
+    --hero-image: none;
+    --border-subtle: #dce4d9;
+    --font-display: Georgia, serif;
+    --font-body: system-ui, sans-serif;
+    --type-heading: var(--font-display);
+    --type-body: var(--font-body);
+    --container-max-width: 74rem;
+    --container-padding-x: clamp(1.25rem, 5vw, 4rem);
+    --section-padding-y: clamp(3.5rem, 8vw, 7rem);
+    --layout-gap: clamp(1rem, 3vw, 1.75rem);
+    --radius-base: 1rem;
+    --card-radius: var(--radius-base);
+    --btn-radius: 0.5rem;
+    --shadow-card: 0 0.5rem 2rem rgb(21 44 37 / 5%);
+  }
+}

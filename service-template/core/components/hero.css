@@ -1,0 +1,54 @@
+@layer components {
+  .hero {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    align-items: center;
+    min-height: clamp(29rem, 54vw, 38rem);
+    overflow: hidden;
+    background: var(--panel-dark) var(--hero-image) center / cover no-repeat;
+    color: var(--text-inverse);
+  }
+
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--hero-overlay-color);
+    opacity: var(--hero-overlay-opacity);
+  }
+
+  .hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 90% 20%, rgb(105 164 120 / 23%), transparent 56%),
+      repeating-radial-gradient(circle at 95% 55%, transparent 0 3.9rem, rgb(224 237 170 / 13%) 4rem 4.05rem);
+    mask-image: linear-gradient(to right, transparent 30%, #000);
+    pointer-events: none;
+  }
+
+  .hero h1 {
+    max-width: 14ch;
+    font-size: clamp(3rem, 8vw, 6.25rem);
+  }
+
+  .hero p {
+    max-width: 40ch;
+    margin-block: 1.25rem 2rem;
+    color: #e6eee6;
+    font-size: clamp(1rem, 2vw, 1.25rem);
+  }
+
+  .hero .btn {
+    background: var(--highlight);
+    color: var(--panel-dark);
+  }
+
+  .hero .btn:hover {
+    background: var(--highlight-hover);
+  }
+}

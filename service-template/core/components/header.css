@@ -1,0 +1,51 @@
+@layer components {
+  body > header {
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  body > header .container,
+  body > header nav,
+  .brand {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  body > header .container {
+    justify-content: space-between;
+    gap: 0.5rem 2rem;
+    padding-block: 0.85rem;
+  }
+
+  .brand {
+    gap: 0.75rem;
+    color: var(--text-primary);
+    font-weight: 750;
+    text-decoration: none;
+  }
+
+  .brand img {
+    width: 2.25rem;
+    height: 2.25rem;
+    object-fit: contain;
+  }
+
+  body > header nav {
+    gap: 0.25rem clamp(1rem, 3vw, 2rem);
+  }
+
+  body > header nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    color: var(--text-primary);
+    font-size: 0.925rem;
+    font-weight: 650;
+    text-decoration: none;
+  }
+
+  body > header nav a:hover {
+    color: var(--accent-primary);
+    text-decoration: underline;
+  }
+}

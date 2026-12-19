@@ -1,0 +1,31 @@
+@layer components {
+  #contact .container {
+    display: grid;
+    gap: var(--layout-gap);
+  }
+
+  #contact address {
+    display: grid;
+    gap: 0.65rem;
+    padding: clamp(1.4rem, 4vw, 2.25rem);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--card-radius);
+    background: var(--bg-elevated);
+    color: var(--text-secondary);
+    font-style: normal;
+    overflow-wrap: anywhere;
+  }
+
+  #contact address p:first-child {
+    color: var(--text-primary);
+    font-size: 1.125rem;
+    font-weight: 700;
+  }
+
+  @media (min-width: 48rem) {
+    #contact .container {
+      grid-template-columns: 1fr 1fr;
+      align-items: start;
+    }
+  }
+}
