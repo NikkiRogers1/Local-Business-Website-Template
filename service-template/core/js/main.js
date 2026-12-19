@@ -4,7 +4,7 @@
 
 const tenant = document.documentElement.dataset.tenant;
 
-if (tenant !== "_template" && !/^[a-z0-9-]+$/.test(tenant)) {
+if (tenant !== "template" && !/^[a-z0-9-]+$/.test(tenant)) {
   throw new Error("Invalid tenant slug");
 }
 
